@@ -102,6 +102,7 @@
                                                 <constraint firstItem="qGu-z7-Qkz" firstAttribute="leading" secondItem="crZ-Ie-Kc0" secondAttribute="leading" id="EfL-R2-zlS"/>
                                                 <constraint firstItem="crZ-Ie-Kc0" firstAttribute="top" secondItem="sSl-Zx-eyI" secondAttribute="top" constant="11" id="SUw-Jj-s7W"/>
                                                 <constraint firstItem="2dl-W3-oRX" firstAttribute="centerY" secondItem="sSl-Zx-eyI" secondAttribute="centerY" id="ZT4-JG-HSJ"/>
+                                                <constraint firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="qGu-z7-Qkz" secondAttribute="bottom" constant="8" id="fb4-k7-Hhk"/>
                                                 <constraint firstItem="crZ-Ie-Kc0" firstAttribute="leading" secondItem="sSl-Zx-eyI" secondAttribute="leading" constant="20" symbolic="YES" id="lr4-Yc-tjL"/>
                                             </constraints>
                                         </tableViewCellContentView>

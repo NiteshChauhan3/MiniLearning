@@ -6,7 +6,6 @@
 //
 
 enum TopicFilter {
-    
     case all
     case completed
     case pending
